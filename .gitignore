@@ -1,0 +1,4 @@
+.build/
+*.app/
+download/
+.DS_Store
